@@ -5,11 +5,7 @@
 <META NAME="viewport" CONTENT="width=device-width, initial-scale=1">
 <META NAME="description" CONTENT="Personal academic website for David Balcarras, Assistant Professor of Philosophy at the University of Lethbridge, works on philosophy of language and mind and metaphysics.">
 <TITLE>David Balcarras</TITLE>
-<!-- OS style: original NetObjects Fusion 4.0.1 graphics, Studio NetObjects, 1998.
-     Fixed native canvas: 749 x 574 (741px template plus 8px right margin). The optional scale wrapper is modern. -->
 <STYLE TYPE="text/css">
-/* Max's Pixel Arial 11 has an 8px native em (11px apparent screen text).
-   Both faces are the supplied fonts, packaged losslessly as WOFF. */
 @font-face {
     font-family: "Pixel Arial 11";
     src: url("os/pixel-arial-11.woff") format("woff");
@@ -21,8 +17,6 @@
     font-weight: 700; font-style: normal; font-display: swap;
 }
 HTML, BODY { margin: 0; padding: 0; background: #CCCCCC; color: #000000; }
-/* Fit to the usable width, never below the native 749px. Scroll horizontally on narrow screens. Reserve a scrollbar gutter where supported
-   to prevent the scale from changing when vertical scrolling begins. */
 HTML { overflow-x: auto; overflow-y: auto; scrollbar-gutter: stable; }
 BODY, TD, A, P, DIV {
     font-family: "Pixel Arial 11", Arial, "Liberation Sans", Helvetica, sans-serif;
@@ -32,9 +26,7 @@ BODY, TD, A, P, DIV {
     font-variant-ligatures: none;
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
-    font-synthesis: style; /* Preserve italic citations; regular and bold are actual supplied faces. */
-    /* Ask for hinted, unsmoothed type where the browser permits it.
-       These are hints; OS font rasterizers can override them. */
+    font-synthesis: style;
     font-smooth: never;
     -webkit-font-smoothing: none;
     -moz-osx-font-smoothing: grayscale;
@@ -57,9 +49,6 @@ P { margin: 0 0 5px; }
     font-family: "Pixel Arial 11", Arial, "Liberation Sans", Helvetica, sans-serif;
     font-size: 8px; line-height: 21px; height: 22px; font-weight: bold; margin: 0; padding: 0;
 }
-/* Each label and its bar occupy the same 22-pixel table row.
-   The original OSLine GIF is 16 pixels tall, so it sits in the center
-   of that row without stretching its bitmap. */
 .nav-label {
     display: block; width: 120px; height: 22px;
     background: url("os/OSButton.gif") no-repeat;
@@ -70,8 +59,6 @@ P { margin: 0 0 5px; }
 }
 .label-text { display: inline-block; white-space: nowrap; }
 .section-line { display: block; width: 600px; height: 16px; }
-/* The owl sits on the Where bar: its native 582px two-row line ends
-   18px before the 600px bar, so continue the line with matching colors. */
 #where-divider { position: relative; width: 600px; height: 16px; }
 #where-owl { display: block; position: absolute; top: -26px; left: 0; width: 582px; height: 27px; pointer-events: none; }
 #owl-line-extension { display: block; position: absolute; top: -2px; left: 582px; width: 18px; height: 2px; box-sizing: border-box; border-top: 1px solid #6F6F6F; border-bottom: 1px solid #E7E7E7; pointer-events: none; }
@@ -87,9 +74,6 @@ P { margin: 0 0 5px; }
     border-left: 1px solid #888888; border-bottom: 1px solid #FFFFFF;
     border-right: 1px solid #FFFFFF;
 }
-/* The native-resolution raster handles ONLY the graphic elements.
-   The real HTML remains above it, so Pixel Arial 11 is rendered normally at
-   the browser's current zoom instead of being magnified as a bitmap. */
 #pixel-screen {
     display: none; position: absolute; top: 0; left: 0;
     z-index: 1; pointer-events: none;
@@ -97,7 +81,6 @@ P { margin: 0 0 5px; }
 }
 @media screen {
     #scale-space.bitmap-graphics #page-wrap IMG { opacity: 0; }
-    /* Keep the animated owl in the live HTML layer, not a frozen canvas frame. */
     #scale-space.bitmap-graphics #page-wrap IMG#where-owl { opacity: 1; }
     #scale-space.bitmap-graphics #title-banner,
     #scale-space.bitmap-graphics .nav-label { background-image: none; }
@@ -241,7 +224,6 @@ P { margin: 0 0 5px; }
     </TABLE>
 </DIV>
 </DIV>
-<!-- Native bitmap graphics; the typography above is live, scalable Pixel Arial 11. -->
 <SCRIPT LANGUAGE="JavaScript" TYPE="text/javascript" SRC="os/pixel-screen.js"></SCRIPT>
 </BODY>
 </HTML>
